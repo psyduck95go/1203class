@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "王妃天崩開局穿越整頓大壞蛋頭豬",
+    "intro": "天崩開局穿越來整頓惡人",
+    "budget": 120,
+    "wants": ["招牌鍋貼", "紅茶"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 6,
+    "lines": {
+      "bought": "吃飽了，本宮去整頓壞蛋！",
+      "hated_on_menu": "這味道本宮受不了。",
+      "not_on_menu": "沒有招牌鍋貼？本宮餓著辦案。",
+      "sold_out": "賣完了？本宮明日早點來。",
+      "too_expensive": "這價錢，比宮中還貴！"
+    }
+  },
+  {
+    "name": "霸凌侯爺",
+    "intro": "專欺負弱小，被王妃盯上",
+    "budget": 50,
+    "wants": ["玉米鍋貼"],
+    "hates": "韭菜鍋貼",
+    "days": [2, 4],
+    "count": 4,
+    "lines": {
+      "bought": "哼，算你們識相。",
+      "hated_on_menu": "韭菜味？本侯爺不進！",
+      "not_on_menu": "沒有玉米鍋貼？掃興！",
+      "sold_out": "賣完了？本侯爺餓著回家。",
+      "too_expensive": "五十元都吃不起…報應來了。"
+    }
+  },
+  {
+    "name": "暖心丫鬟",
+    "intro": "買熱飲安慰被欺負的同伴",
+    "budget": 60,
+    "wants": ["豆漿", "紅茶"],
+    "hates": null,
+    "days": [2, 4],
+    "count": 4,
+    "lines": {
+      "bought": "喝口熱的，別怕，有王妃在。",
+      "hated_on_menu": "這味道她不喜歡，換一家。",
+      "not_on_menu": "沒有豆漿？她最愛喝的說。",
+      "sold_out": "賣完了…只好抱抱她了。",
+      "too_expensive": "好貴，我的月錢不夠……"
+    }
+  }
+]
